@@ -1,0 +1,1 @@
+Nginx reverse-proxy configuration for the QGHS CONNECT Docker Compose stack. See ../FIREWALL_DOCKER_DEPLOYMENT.md for setup and security limitations.
